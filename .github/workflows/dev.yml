@@ -1,4 +1,3 @@
-
 name: DEV CI/CD Pipeline
 
 on:
@@ -25,7 +24,8 @@ jobs:
         run: |
           echo "Deploying to DEV environment"
           echo "Branch: $GITHUB_REF_NAME"
-            - name: Debug OIDC Claims
+
+      - name: Debug OIDC Claims
         run: |
           TOKEN_JSON=$(curl -sS \
             -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
