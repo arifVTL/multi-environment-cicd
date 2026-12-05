@@ -1,4 +1,4 @@
-```yaml
+
 name: DEV CI/CD Pipeline
 
 on:
@@ -36,4 +36,3 @@ jobs:
         run: |
           aws sts get-caller-identity
           echo "AWS OIDC Authentication Successful!"
-```
